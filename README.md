@@ -230,6 +230,7 @@ This repo collects papers and repositories about agent. Especially, we focus on 
 - [Awesome LLM Powered Agent](https://github.com/hyp1231/awesome-llm-powered-agent)
 - [Awesome AI Agents](https://github.com/Jenqyang/Awesome-AI-Agents)
 - [Embodied_AI_Paper_List](https://github.com/HCPLab-SYSU/Embodied_AI_Paper_List)
+- [Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai)
 - [Awesome-Multimodal-Large-Language-Models](https://github.com/BradyFU/Awesome-Multimodal-Large-Language-Models)
 - [Awesome-LLM](https://github.com/Hannibal046/Awesome-LLM)
 - [diffusion-literature-for-robotics](https://github.com/mbreuss/diffusion-literature-for-robotics)
