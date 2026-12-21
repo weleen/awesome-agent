@@ -282,6 +282,7 @@ This repo collects papers and repositories about agent. Especially, we focus on 
 - [Crew AI](https://github.com/crewAIInc/crewAI)
 - [LangGraph](https://github.com/langchain-ai/langgraph)
 - [CAMEL](https://github.com/camel-ai/camel)
+- [ReMynd](https://remyndai.com) - Desktop app that gives your computer local photographic memory for you and your AI agents. Works with Claude Code, Codex, or any MCP agent on the free plan; local transcription and zero-retention cloud AI endpoints.
 
 ### Links
 
